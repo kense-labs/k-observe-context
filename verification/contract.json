@@ -1,0 +1,1 @@
+{"scope":"W3C Trace Context 00 版单个 traceparent 与严格 tracestate 子集。校验小写非零 ID，注入时仅保留采样位。队列按值保存时间戳和上下文，包含正在投递项最多 16 条，失败保留首项，关闭后仅可排空。拒绝空列表成员和制表符，不合并多行，不支持未来版本、baggage 或跨线程同步。","domain":"四个 trace ID、三个 span ID、五个标志与五个状态串，检查解析、输出及错误隔离。端到端另测 4096 条慢接收、重试、关闭与独立队列。未穷举 HTTP 编码或并发调度。","mutant":["return nonzero;","return true;"]}
